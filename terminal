@@ -1,5 +1,5 @@
-#nmcli con add type wifi ifname wlan0 con-name "kopisec" autoconnect yes ssid "kopisec"
-#nmcli con modify "kopisec" 802-11-wireless.mode ap 802-11-wireless.band bg ipv4.method shared
+nmcli con add type wifi ifname wlx7c8bca06873a con-name "kopisec" autoconnect yes ssid "kopisec"
+nmcli con modify "kopisec" 802-11-wireless.mode ap 802-11-wireless.band bg ipv4.method shared
 nmcli con modify "kopisec" wifi-sec.key-mgmt wpa-psk
 nmcli con modify "kopisec" wifi-sec.psk "03091993"
 nmcli con up "kopisec"
